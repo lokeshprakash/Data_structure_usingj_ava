@@ -1,0 +1,60 @@
+//Problem Statement:
+
+You are given an array of integers arr. Your task is to find all the leaders in the array.
+
+An element is called a leader if it is greater than or equal to all the elements to its right side.
+
+The rightmost element is always a leader.
+Input Format
+- The first line contains an integer N, representing the size of the array.
+- The second line contains N space-separated integers.
+Output Format
+Print all the leader elements in the order in which they appear in the original array.
+Example 1
+Input:
+6
+16 17 4 3 5 2
+
+Output:
+17 5 2
+
+Explanation:
+- 16 → Not a leader (17 is greater).
+- 17 → Leader.
+- 4 → Not a leader (5 is greater).
+- 3 → Not a leader (5 is greater).
+- 5 → Leader.
+- 2 → Leader (rightmost element).
+
+import java.util.*;
+public class array_leader
+{
+    public static void main(String args[])
+    {
+        Scanner in=new Scanner (System.in);
+        {
+            int num=in.nextInt();//5
+            int array[]=new int[num];//16 17 4 3 5 2
+            for(int i=0;i<num;i++)
+            {
+                array[i]=in.nextInt();
+            }
+            int max=array[num-1];//2
+            int m=0, array2[]=new int[num];
+            array2[m]= array[num-1];//2
+            for(int i=num-2;i>=0;i--)
+            {
+                if(max<array[i])
+                {
+                    m=m+1;
+                    array2[m]=array[i];
+                    max=array[i];
+                }
+            }
+            for(int i=m;i>=0;i--)
+            {
+                System.out.print(array2[i]+" ");
+        }
+        }
+    }
+}
