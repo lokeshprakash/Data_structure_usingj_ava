@@ -26,6 +26,11 @@ Explanation:
 - 5 → Leader.
 - 2 → Leader (rightmost element).
 
+time complexity=O(n)
+space complexity=O(n)
+
+we can optimize my altering the old array 
+
 import java.util.*;
 public class array_leader
 {
