@@ -1,3 +1,43 @@
+Problem Statement
+You are given an integer array nums containing n elements.
+
+Your task is to determine whether the array contains any duplicate elements.
+
+Return:
+- true if at least one element appears more than once.
+- false if every element is unique.
+Example 1
+Input:
+5
+1 2 3 1 5
+
+Output:
+True
+
+Explanation: The number 1 appears twice.
+Example 2
+Input:
+5
+1 2 3 4 5
+
+Output:
+False
+
+Explanation: Every element appears only once.
+Example 3
+Input:
+6
+2 4 6 8 2 4
+
+Output:
+True
+
+Explanation: Both 2 and 4 appear more than once.
+Constraints
+- 1 <= n <= 10^5
+- Array elements can be positive, negative, or zero.
+- Try to solve it without sorting the array.
+
 import java.util.*;
 public class visited
 {
