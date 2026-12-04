@@ -1,0 +1,32 @@
+LeetCode 1480 | Running Sum of 1D Array – Prefix Sum Approach | Java | O(n) Time Complexity
+
+lokesh_lokie
+
+Intuition
+We need to calculate the cumulative sum of array elements. Each position stores the sum of all elements from index 0 to the current index.
+
+Approach
+I used the Prefix Sum approach.
+
+First, I created a new array to store the running sums and copied the first element into it.
+
+Then, I traversed the original array starting from index 1. For each position, I added the current element to the previous prefix sum.
+
+Finally, I returned the prefix array.
+
+Complexity
+Time Complexity: O(n), because we traverse the array once.
+Space Complexity: O(n), because we create an additional prefix array of size n.
+Code
+
+class Solution {
+    public int[] runningSum(int[] nums) {
+        int prefix[]=new int[nums.length];
+        prefix[0]=nums[0];
+        for(int i=1;i<nums.length;i++)
+        {
+            prefix[i]=prefix[i-1]+nums[i];
+        }
+        return prefix;
+    }
+}
