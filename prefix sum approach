@@ -9,6 +9,7 @@ We need to calculate the cumulative sum of array elements. Each position stores 
 Approach
 I used the Prefix Sum approach.
 
+
 First, I created a new array to store the running sums and copied the first element into it.
 
 Then, I traversed the original array starting from index 1. For each position, I added the current element to the previous prefix sum.
