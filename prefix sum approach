@@ -3,6 +3,7 @@ LeetCode 1480 | Running Sum of 1D Array – Prefix Sum Approach | Java | O(n) Ti
 lokesh_lokie
 
 Intuition
+
 We need to calculate the cumulative sum of array elements. Each position stores the sum of all elements from index 0 to the current index.
 
 Approach
